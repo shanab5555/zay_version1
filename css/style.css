@@ -1,0 +1,1047 @@
+    /* All Elements Edits */
+    *{
+
+        margin: 0;
+        padding: 0;
+
+    }
+    /* _________________________________________________________________________ */
+
+    /* ======================================================================================================
+    =============================================   Page index   ============================================
+    ======================================================================================================= */
+    /* start header css */
+
+    /* start nav css */
+    .body_index nav{
+
+        background: transparent;
+        position: fixed;
+        width: 100%;
+        z-index: 99999;
+        color: white;
+        transition: background .5s ease;
+
+    }
+
+    .body_index nav img{
+
+        width: 28%;
+        margin-left: 5%;
+
+    }
+
+    .body_index .ul_nav{
+
+        height: 100%;
+        font-size: 18px;
+
+    }
+
+    .body_index .ul_nav a{
+        color: white;
+        display: flex;
+        align-items: center;
+        width: 11%;
+        font-weight: 400;
+    }
+
+    .body_index .ul_nav a:nth-child(1){
+
+        color: #69bb7e;
+
+    }
+
+    .body_index .ul_nav a:hover{
+
+        color: #69bb7e;
+
+    }
+
+    .body_index .nav_icon{
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        font-size: 20px;
+        padding-left: 14%;
+
+    }
+
+    .body_index .nav_icon a{
+
+        color: white;
+
+    }
+
+    .body_index .nav_icon .icons{
+
+        cursor: pointer;
+
+    }
+
+    .body_index .nav_icon .icons:hover{
+
+        color: #69bb7e;
+        
+    }
+
+    /* End nav css */
+
+    /* start main header css */
+    .body_index article{
+
+        position: relative;
+
+    }
+
+    .body_index article div{
+
+        position: absolute;
+        top: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        background: #000000a3;
+
+    }
+
+    .body_index article div p{
+
+        color: #69bb7e;
+        font-size: 45px;
+        font-weight: 600;
+        white-space: nowrap;
+        overflow: hidden;
+        padding-right:5px ;
+        border-right:3px solid #69bb7e;
+        animation: zay 20s .5s steps(43) infinite alternate, zay-border .75s infinite ;
+    }
+
+    .main_bar{
+
+      display: none;
+
+    }
+
+    .body_index video{
+        
+        width: 100%;
+        height: 90%;
+    }
+    
+    #video_desktop ,#video_mobile {
+
+      display: none;
+
+    }
+    /* End main header css */
+    /* End header css */
+
+    /* start main css */
+
+    .body_index main{
+
+        background-color: #efefef;
+        height: 700px;
+        margin-top: -1%;
+        padding-top: 5%;
+
+    }
+
+    .body_index .main-left, .body_index .main2-left,.body_index .main3-left{
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 3%;
+        padding-top: 5% ;
+        color: black;
+
+    }
+
+    .body_index .main-left h1{
+        
+        color: #69bb7e;
+        font-size: 50px;
+
+    }
+
+    .body_index .main-left h1 span{
+
+        font-weight: 300;
+
+    }
+
+    .body_index main p:nth-last-child(2){
+        
+        font-size: 32px;
+        font-weight: 300;
+        line-height: 1;
+        
+    }
+
+    .body_index main p:nth-last-child(1){
+        
+        font-size: 18px;
+        font-weight: 300;
+        
+    }
+
+    .body_index main p a ,.body_index main p a:hover {
+
+        text-decoration: underline;
+        color: #69bb7e;
+
+    }
+
+    .carousel-indicators li{
+
+        background-color: #69bb7e;
+        padding: 0.009%;
+
+    }
+
+    .carousel-control-next-icon {
+
+        color: #69bb7e;
+        margin-left: 20%;
+        
+        
+    }
+
+    .carousel-control-prev-icon{
+        
+        color: #69bb7e;
+        margin-right: 20%;
+
+    }
+
+    .body_index .main3-left h1 ,.body_index .main2-left h1{
+
+        font-weight: 600;
+        
+    }
+
+    .body_index .main2-left p span{
+
+        color: #000;
+        font-weight: 600;
+
+    }
+
+    /* End main css */
+    /* ______________________________________________________________________________ */
+    
+    /* start section css */
+    
+    .body_index .section_one , .body_index .section_two {
+        
+        height: 700px;
+        
+    }
+    
+    .body_index .section_head{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: black;
+        margin-top: 6%;
+    }
+
+    .body_index .section_head h1{
+        
+        font-size: 47px;
+        
+    }
+    
+    .body_index .section_head p{
+
+        width: 47%;
+        text-align: center;
+        font-size: 17.5px;
+
+    }
+
+    .body_index .section_shoes ,.body_index .section_watch ,.body_index .section_Accessories {
+        
+        text-align: center;
+        
+        margin-top: 5%;
+        
+    }
+
+    .body_index .hover_img1 ,.body_index .hover_img2 ,.body_index .hover_img3 {
+        
+        position: relative;
+        
+    }
+    
+    .body_index .hover_img1 p ,.body_index .hover_img2 p ,.body_index .hover_img3 p {
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 76%;
+        height: 100%;
+        position: absolute;
+        top: 0%;
+        right: 0%;
+        margin-right: 12%;
+        color: #69bb7e;
+        background: #00000075;
+        border-radius: 77%;
+        transition: 0.5s;
+        font-size: 24px;
+        font-weight: 500;
+        opacity: 0;
+        cursor: pointer;
+        
+    }
+    
+    .body_index .hover_img1 p:hover ,.body_index .hover_img2 p:hover ,.body_index .hover_img3 p:hover {
+
+        opacity: 1;
+        transform: scale(.95);
+        
+    }
+    
+    .body_index .section_main img{
+        
+        width: 75%;
+        text-align: center;
+        border-radius: 50%;
+        border: 1px solid #dde3f1;
+        cursor: pointer; 
+        transition: 0.5s;
+        
+    }
+
+    .body_index .section_main h1{
+
+        font-size: 22px;
+        margin: 4% 0%;
+    }
+
+    .body_index .section_main button{
+
+        text-transform: capitalize;
+        font-size: 16px;
+
+    }
+    /* End section css */
+    /* ______________________________________________________________________________ */
+    
+    
+    /* start setion 2 css */
+    .body_index .section_two .main{
+        
+        padding-top: 15%;
+        
+    }
+    
+
+    /* message error css */
+    .toast-container {
+      position: fixed;
+      top: 100px;
+      right: 0px;
+      z-index: 9999;
+      width: 20%;
+    }
+    
+    .toast {
+        /* width: 100%; */
+      background-color: #139c4aa6; 
+      color: white;
+      padding: 15px 0px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: translateX(100%);
+      transition: all 0.5s ease;
+    }
+
+    /* لما تبقى ظاهرة */
+    .toast.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* end setion 2 css */
+    /* ______________________________________________________________________________ */
+    
+    /* Start Footer Css */
+    .body_index footer{
+        background-color: rgb(20 164 77);
+    }
+    
+    #bar-icon{
+
+      display: none;
+
+    }
+    
+    
+    /* End Footer Css */
+    /* ______________________________________________________________________________ */
+
+    @keyframes zay {
+    0%   { width: 0; }
+    50%  { width: 65%;}   /* يوصل للنهاية أسرع */
+    60%  { width: 65%;}   /* يفضل ثابت شوية */
+    100% { width: 0; }     /* يرجع تاني */
+    }
+
+    @keyframes zay-border{
+
+        50%{
+
+            border-color: transparent; 
+
+        }
+
+    }
+
+    /* ======================================================================================================
+    =============================================   Page Login   ============================================
+    ======================================================================================================= */
+
+    .body_login nav{
+
+        background: transparent;
+        position: fixed;
+        width: 100%;
+        z-index: 99999;
+        color: white;
+        transition: background .5s ease;
+        margin-left: -.5%;
+
+    }
+
+    .body_login nav img{
+
+        width: 28%;
+        margin-left: 5%;
+
+    }
+
+    .body_login .ul_nav{
+
+        height: 100%;
+        font-size: 18px;
+
+    }
+
+    .body_login .ul_nav a{
+        color: white;
+        display: flex;
+        align-items: center;
+        width: 11%;
+        font-weight: 400;
+    }
+
+    .body_login .ul_nav a:hover{
+
+        color: #69bb7e;
+
+    }
+
+    .body_login .nav_icon{
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        font-size: 20px;
+        padding-left: 14%;
+
+    }
+
+    .body_login .nav_icon a{
+        
+        color: white;
+        
+    }
+    .body_login .nav_icon a:nth-child(2){
+
+        color: #69bb7e;
+
+    }
+    
+    .body_login .nav_icon .icons{
+
+        cursor: pointer;
+
+    }
+
+    .body_login .nav_icon .icons:hover{
+
+        color: #69bb7e;
+        
+    }
+
+    .body_login {
+      font-family: "Roboto", sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #69bb7e, #2c3e50);
+    }
+
+    .login-container {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+      margin: auto; 
+      margin-top: 12%;
+    }
+
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .login-container input:focus {
+      border-color: #69bb7e;
+      box-shadow: 0 0 5px #69bb7e;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #69bb7e;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-container button:hover {
+      background: #57a06b;
+    }
+
+    .login-container p {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .login-container a {
+      color: #69bb7e;
+      text-decoration: none;
+    }
+
+    .login-container a:hover {
+      text-decoration: underline;
+    }
+
+    /* ======================================================================================================
+    =============================================   Page register   =========================================
+    ======================================================================================================= */
+
+      .body_register nav{
+      background: transparent;
+      position: fixed;
+      width: 100%;
+      z-index: 99999;
+      color: white;
+      transition: background .5s ease;
+      margin-left: -.5%;
+    }
+
+    .body_register nav img{
+      width: 28%;
+      margin-left: 5%;
+    }
+
+    .body_register .ul_nav{
+      height: 100%;
+      font-size: 18px;
+    }
+
+    .body_register .ul_nav a{
+      color: white;
+      display: flex;
+      align-items: center;
+      width: 11%;
+      font-weight: 400;
+    }
+
+    .body_register .ul_nav a:hover{
+      color: #69bb7e;
+    }
+
+    .body_register .nav_icon{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      font-size: 20px;
+      padding-left: 14%;
+    }
+
+    .body_register .nav_icon a{
+       color: white;
+      }
+    .body_register .nav_icon a:nth-child(2){
+       color: #69bb7e;
+      }
+
+    .body_register .nav_icon .icons{
+       cursor: pointer; 
+      }
+    
+    .body_register .nav_icon .icons:hover{
+       color: #69bb7e;
+      }
+
+    .body_register {
+      font-family: "Roboto", sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #69bb7e, #2c3e50);
+    }
+
+    .register-container {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      width: 400px;
+      text-align: center;
+      margin: auto; 
+      margin-top: 7%;
+    }
+
+    .register-container h2 {
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .register-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .register-container input:focus {
+      border-color: #69bb7e;
+      box-shadow: 0 0 5px #69bb7e;
+    }
+
+    .register-container button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #69bb7e;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .register-container button:hover {
+      background: #57a06b;
+    }
+
+    .register-container p {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .register-container a {
+      color: #69bb7e;
+      text-decoration: none;
+    }
+
+    .register-container a:hover {
+      text-decoration: underline;
+    }
+
+    /* ======================================================================================================
+    =============================================   Page about   ============================================
+    ======================================================================================================= */
+    
+    
+    
+    
+    
+    /* ======================================================================================================
+    =============================================    تعديل علي التلفون   ===================================
+    ======================================================================================================= */
+@media only screen and (max-width:500px){
+
+  .body_index .ul_nav a ,.body_index .icons {
+
+    display: none;
+
+  }
+
+  .body_index nav img{
+
+    width: 18%;
+    margin-left: 5%;
+    margin-top: 5%;
+
+  }
+
+  .body_index nav{
+
+    margin-top: -2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+  }
+  
+  /* From Uiverse.io by vk-uiux */ 
+#checkbox {
+  display: none;
+}
+
+.toggle {
+
+    position: relative;
+    width: 33px;
+    cursor: pointer;
+    margin: auto;
+    display: block;
+    height: calc(4px * 3 + 11px * 2);
+    margin-top: -10%;
+}
+
+.bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: calc(4px / 2);
+  background: #69bb7e;
+  color: inherit;
+  opacity: 1;
+  transition: none 0.35s cubic-bezier(.5,-0.35,.35,1.5) 0s;
+}
+
+.main_bar{
+  
+  position: fixed;
+  top: 0px;
+  right: -1px;
+  background: rgba(0, 0, 0, 0.76);
+  z-index: 9999;
+  width: 64%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 21% 0% 13%;
+  height: 480px;
+  transition: 1s;
+  transform: translatex(100%);
+  border-radius: 15px 0% 0% 36px;
+
+}
+
+
+.main_bar .div_bar{
+  
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  text-align: center;
+}
+
+.main_bar .icon_bar a , 
+.main_bar .div_bar a {
+  
+  color: white;
+  font-size: 25px;
+
+}
+
+.main_bar .icon_bar a:hover , 
+.main_bar .div_bar a:hover {
+
+  color: #69bb7e;
+
+}
+  
+.main_bar .icon_bar {
+
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  font-size: 30px;
+
+}
+
+/***** Tornado Animation *****/
+
+  #menuToggle{
+
+    display: block;
+    margin-top: 6%;
+    margin-right: 3%;
+    width: 18%;
+
+  }
+
+  .bar--top {
+    bottom: calc(50% + 11px + 4px/ 2);
+    transition-property: bottom,transform;
+    transition-delay: calc(0s + 0.35s) * .6;
+  }
+
+  .bar--middle {
+    top: calc(50% - 4px/ 2);
+    transition-property: opacity,transform;
+    transition-delay: calc(0s + 0.35s * .3);
+    margin-top: -10%;
+  }
+
+  .bar--bottom {
+    top: calc(50% + 11px + 4px/ 2);
+    transition-property: top,transform;
+    transition-delay: 0s;
+    margin-top: -24%;
+  }
+
+  #checkbox:checked + .toggle .bar--top {
+    transform: rotate(-135deg);
+    transition-delay: 0s;
+    bottom: calc(50% - 4px/ 2);
+  }
+
+  #checkbox:checked + .toggle .bar--middle {
+    opacity: 0;
+    transform: rotate(-135deg);
+    transition-delay: calc(0s + 0.35s * .3);
+  }
+
+  #checkbox:checked + .toggle .bar--bottom {
+    top: calc(50% - 4px/ 2);
+    transform: rotate(-225deg);
+    transition-delay: calc(0s + 0.35s * .6);
+  }
+  
+  .body_index article div {
+
+    height: 100%;
+  
+  }
+
+  .body_index article div p {
+
+    font-size: 34.5px;
+    animation: zay 15s .5s steps(43) infinite alternate, zay-border .75s infinite;
+
+  }
+  
+  .body_index .main-left, .body_index .main2-left, .body_index .main3-left {
+  
+    text-align: center;
+    margin-top: 10%;
+  
+  }
+  
+  .body_index main{
+      background-color: #efefef;
+      height: 825px;
+      margin-top: -1%;
+      padding-top: 14%;
+  }
+
+  .carousel slide{
+  
+    height: 500px;
+  
+  }
+  
+  .body_index #main-img1 img{
+  
+    padding-top: 19% ;  
+
+  }
+
+  .body_index .main-left h1 {
+    color: #69bb7e;
+    font-size: 36px;
+    margin-top: 0%;
+    margin-bottom: 5%;
+}
+
+.body_index main p:nth-last-child(2) {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1;
+}
+  
+  .body_index #main-img2 img{
+  
+        padding-bottom: 0% ;
+        width: 120% ;
+        margin-left: 0% ;
+  
+  }
+  
+  .body_index #main-img3 img{        
+
+      width: 111% ;
+      margin-left: 0%;
+      padding-top: 22% ;
+      padding-bottom: 26.2% ;
+
+  }
+
+  .carousel-indicators li{
+
+    display: none;
+
+  }
+
+  .body_index .main3-left h1 ,.body_index .main2-left h1 ,.body_index .main1-left h1 {
+
+    margin-top: -16%;
+
+  }
+
+  .body_index .main2-left h1{
+
+    margin-top: 10%;
+
+  }
+  
+  .body_index .section_head h1 {
+      font-size: 33px;
+      text-align: center;
+      padding-top: 15%;
+  }
+  
+  .body_index .section_head p {
+      width: 100%;
+      text-align: center;
+      font-size: 16.5px;
+      padding-top: 1%;
+      letter-spacing: 0.2px;
+  }
+  
+  .body_index .hover_img1, .body_index .hover_img2, .body_index .hover_img3 {
+     
+    margin-top: 15%;
+  
+  }
+  
+  .body_index .section_one {
+      height: 1800px;
+  }
+  
+  .body_index .section_two {
+      height: 41pc;
+      padding-top: 25% ;
+  }
+  
+  .body_index .section_two .main p{
+  
+      width: 80%;
+      margin-top: -2%;
+      margin-left: 11%;
+  
+  }
+
+  .body_index .section_two .main{
+
+      padding-top: 40%;
+
+  }
+  
+  .body_index .section_two .main form{
+    
+      display: flex ;
+      flex-direction: column;
+  
+  }
+  
+  
+  .body_index .section_two .main input{
+  
+    width: 100% !important;
+    margin: 5% 0%;
+    text-align: center;
+    padding: 6% 0%;
+
+  
+  }
+  
+  .body_index footer {
+      background-color: rgb(20 164 77);
+      text-align: center;
+  }
+  
+  .body_index footer p{
+    
+    margin: 2% 11%;
+    
+  }
+  
+  .body_index footer .icon-social{
+  
+      font-size: 31px;
+      margin: 4% 3% 0%;
+      
+    }
+    
+    .carousel-control-next-icon ,.carousel-control-prev-icon{
+    
+        display: none;
+    
+    }
+    
+    .body_index main .main1 ,
+    .body_index main .main2 ,
+    .body_index main .main3  {
+    
+        display: flex;
+        flex-direction: column-reverse;
+    
+    }
+
+    .toast-container {
+    position: fixed;
+    top: 90px;
+    right: 0px;
+    z-index: 9999;
+    width: 50%;
+    }
+    
+}
